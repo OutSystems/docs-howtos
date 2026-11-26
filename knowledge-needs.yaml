@@ -231,6 +231,11 @@ knowledge-needs:
       description: Wants to create a client action with an output parameter in
         Service Studio when they need to return a retrieved value from the
         flow.
+    - name: Client function output
+      id: client-function-output
+      description: Wants to understand how setting the Function property to Yes
+        on an OutSystems 11 Client Action limits it to exactly one output
+        parameter, so they can configure the action as a function correctly.
     - name: Generate order code
       id: generate-order-code
       description: Wants to generate the next order code in a screen action when
