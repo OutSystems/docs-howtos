@@ -16,3 +16,7 @@ config.yml
 styles/*
 # Ignore all mcp.json files anywhere in the repo
 **/mcp.json
+# Python bytecode and caches (the CI scripts under .github/scripts are Python)
+__pycache__/
+*.py[cod]
+.pytest_cache/
