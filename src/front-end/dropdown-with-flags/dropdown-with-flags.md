@@ -2,6 +2,8 @@
 tags:
   - CSS
   - Entities
+  - Forge
+  - Front-End
   - OutSystems UI
   - UI Patterns
   - Widgets

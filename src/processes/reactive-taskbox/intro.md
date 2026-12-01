@@ -3,6 +3,7 @@ tags:
   - Blocks
   - Business Processes
   - Forge
+  - Front-End
   - Layouts
   - Taskbox
   - UI
