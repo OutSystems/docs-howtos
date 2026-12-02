@@ -43,8 +43,9 @@ To include values for Input Parameters in your deep link use the following synta
 
 <div class="info" markdown="1">
 
-If you use a **RedirectToURL** destination to open a external website, you can't call a deep link back to the mobile app from the external website in iOS devices.
-Instead if you need to open an external website, use the **OpenInExternalBrowser** client action from the [InAppBrowser Plugin](https://www.outsystems.com/forge/component-overview/1558/inappbrowser-plugin) with the **URL** set as the external website url.
+To open an external website from your mobile app, use the **OpenInExternalBrowser** client action from the [InAppBrowser Plugin](https://www.outsystems.com/forge/component-overview/1558/inappbrowser-plugin) with the **URL** set as the external website URL. The deep link back to the app works from the external browser.
+
+In apps built with MABS 13 or later, the main WebView only loads pages from the app's own host. A **RedirectToURL** destination that points to an external website opens it in the device's default browser. In apps built with earlier MABS versions, the external website loads inside the WebView. On iOS devices, you can't call a deep link back to the app from it.
 
 </div>
 
