@@ -16,7 +16,9 @@ outsystems-tools:
 coverage-type:
   - apply
 topic:
-  - reverse-proxy-scenarios
+  - configure-end-to-end-https
+  - configure-multi-app-path-routing
+  - configure-ssl-offloading
 ---
 
 # Common use cases in reverse proxy scenarios
