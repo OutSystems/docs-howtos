@@ -20,7 +20,7 @@ outsystems-tools:
 coverage-type:
   - apply
 topic:
-  - consume-webservice-via-extension
+  - consume-webservice-via-extension-o11
 ---
 
 # How to consume a Web Service in Integration Studio
