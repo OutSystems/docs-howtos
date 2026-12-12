@@ -10,7 +10,6 @@ tags:
   - Data
   - Data Integrity
   - Data Model
-  - Data Synchronization
   - Entities
   - External Databases
 audience:
