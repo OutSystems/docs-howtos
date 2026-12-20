@@ -7,12 +7,12 @@ platform-version: o11
 figma: https://www.figma.com/file/o7Rkyuxm89D6KrjD7AOYCU/Infrastructure?node-id=1242:252
 tags:
   - Infrastructure
+  - Mobile app
   - Performance
   - Platform Server
   - Security
   - Settings
   - Traditional Web
-  - Web
 audience:
   - Platform administrator
   - Developer

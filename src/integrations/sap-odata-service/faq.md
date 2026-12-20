@@ -6,6 +6,7 @@ app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma: https://www.figma.com/file/gKoXqtZTY2IJjyMWschrRB/Integrations?node-id=1242:317
 tags:
+  - Data
   - Logic
   - REST
   - Troubleshooting

@@ -13,7 +13,6 @@ tags:
   - Plugins
   - Traditional Web
   - Web
-  - Widgets
 audience:
   - Front-end developer
   - Developer
