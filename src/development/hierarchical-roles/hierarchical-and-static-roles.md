@@ -15,6 +15,7 @@ platform-version: o11
 figma:
 audience:
   - Developer
+  - Architect
   - Front-end developer
 outsystems-tools:
   - service studio

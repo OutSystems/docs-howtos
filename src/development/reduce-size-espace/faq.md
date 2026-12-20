@@ -12,8 +12,10 @@ tags:
   - Optimization
   - Performance
 audience:
+  - Architect
   - Developer
   - Front-end developer
+  - Tech lead
 outsystems-tools:
   - service studio
   - architecture dashboard
