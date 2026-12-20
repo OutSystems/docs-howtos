@@ -7,7 +7,7 @@ tags:
   - Mobile app
   - Native App
   - Plugins
-summary: Explore how OutSystems 11 (O11) integrates with Pushwoosh for sending push notifications across various devices using a dedicated plugin.
+summary: OutSystems 11 (O11) Pushwoosh plugin setup registers devices with APNS and FCM and sends broadcast or targeted push notifications.
 guid: 015dc204-9e52-4cd6-8a23-5e96096f9548
 locale: en-us
 app_type: traditional web apps, mobile apps, reactive web apps
