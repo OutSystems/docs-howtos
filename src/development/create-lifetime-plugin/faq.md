@@ -20,7 +20,8 @@ outsystems-tools:
 coverage-type:
   - apply
 topic:
-  - create-lifetime-plugin
+  - plugin-development-setup
+  - plugin-production-deploy
 ---
 
 # How to create a LifeTime Plugin

@@ -21,7 +21,8 @@ outsystems-tools:
 coverage-type:
   - apply
 topic:
-  - prevent-content-copying
+  - prevent-context-menu
+  - prevent-text-selection
 ---
 
 # How do you prevent users from copying text or images?
