@@ -18,6 +18,7 @@ audience:
 outsystems-tools:
   - platform server
 coverage-type:
+  - remember
   - apply
 topic:
   - redis-hardware-sizing
