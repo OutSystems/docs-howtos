@@ -19733,6 +19733,11 @@ knowledge-needs:
         required PNG variants in a ZIP file and configuring splash screen paths and
         preferences in the Extensibility Configurations JSON, so that the app shows the
         intended splash screen before it finishes loading.
+    - name: Configure splash screens
+      id: configure-splash-screens
+      description: Wants to configure a mobile app's splash screen type, branding, loading
+        behavior, and startup screen options in ODC Studio, so that the app presents the
+        intended launch experience while it initializes.
     - name: Custom app icons
       id: custom-app-icons
       description: Wants to replace a mobile app's default icon with custom icon assets by
