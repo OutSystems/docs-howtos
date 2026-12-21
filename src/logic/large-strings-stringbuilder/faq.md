@@ -1,5 +1,5 @@
 ---
-summary: Explore efficient string building in OutSystems 11 (O11) using StringBuilder for enhanced performance.
+summary: OutSystems 11 (O11) StringBuilder usage reduces large-string processing time by replacing repeated concatenation with optimized appends.
 guid: ff4c1cf6-5e3f-4d4e-b1f6-2c685294e002
 locale: en-us
 app_type: traditional web apps, mobile apps, reactive web apps

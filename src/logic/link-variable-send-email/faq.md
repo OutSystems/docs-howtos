@@ -1,5 +1,5 @@
 ---
-summary: Explore how to generate direct survey links in emails using OutSystems 11 (O11).
+summary: OutSystems 11 (O11) survey email links use GetEntryURL and SurveyId to open a specific survey directly.
 guid: 9d7eb119-b1b4-4c4d-9d25-c49990eb260e
 locale: en-us
 app_type: traditional web apps
