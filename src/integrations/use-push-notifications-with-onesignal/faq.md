@@ -2,10 +2,12 @@
 summary: "OneSignal push notifications for OutSystems platform: install the plugin, configure iOS and Android, register devices, and send notifications."
 tags:
   - Android
+  - Cordova
   - Forge
   - iOS
   - Mobile app
   - Plugins
+  - REST
 guid: d7d5445d-d28d-4acb-b158-b6d85b7f2ace
 locale: en-us
 app_type: mobile apps
@@ -145,7 +147,7 @@ Using the Cordova-based extensibility configurations schema (for MABS versions l
     }
 ```
 
-Note that you can only use the Cordova-based extensibility for MABS versions lower than 12. It won't work on MABS 12.
+Note that you can only use the Cordova-based extensibility for MABS versions lower than 12. It won't work on MABS 12 or later.
 
 ### Registering a device with a user
 
@@ -245,6 +247,8 @@ Use this path if you can't or don't want to upgrade the OneSignal component vers
 Use this path for the cleanest upgrade.
 
 1. Upgrade the **OneSignal Plugin** component from Forge to version **3.8.1+**. The new default base URL is already `https://api.onesignal.com`.
+
+    MABS 13 requires a higher minimum version of the OneSignal plugin: 3.8.3 for O11 and 1.2.3 for ODC. For more information, refer to the [system requirements](https://success.outsystems.com/support/release_notes/mobile_apps_build_service_versions/mabs_13_release_notes/#system-requirements) in the MABS 13 release notes.
 1. Generate a new v2 app token in the OneSignal dashboard (same as Path A, step 1).
 1. In your application, replace the value passed to `OneSignalRestAPIKey` with the new v2 app token.
 

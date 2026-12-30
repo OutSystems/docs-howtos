@@ -22,11 +22,18 @@ coverage-type:
 topic:
   - check-plugin-uses-cocoapods
   - cocoapods-support-outsystems
+isautopublish: true
 ---
 
 # Does OutSystems support CocoaPods
 
 Yes, OutSystems currently provides support for CocoaPods-dependent plugins that are built using Objective-C.
+
+<div class="info" markdown="1">
+
+MABS 13 supports Swift Package Manager (SPM) for iOS dependencies, and Capacitor apps use SPM by default instead of CocoaPods. CocoaPods trunk is read-only since 2 December 2026. In MABS 13 and later, the `iosPackageManager` build configuration selects the package manager of a Capacitor app, and MABS ignores the `spmPreview` build configuration. For more information, refer to the [breaking changes](https://success.outsystems.com/support/release_notes/mobile_apps_build_service_versions/mabs_13_release_notes/#breaking-changes) in the MABS 13 release notes. The guidance in this article still applies to apps built with earlier MABS versions.
+
+</div>
 
 ## What is CocoaPods?
 
@@ -40,7 +47,7 @@ Now, with CocoaPods support, developers only need to include the phonegap- plugi
 
 Note that, for now, OutSystems only supports Objective-C Cocoa projects.
 
-## How to know if your Plugin uses CocoaPods?
+## How to know if your plugin uses CocoaPods?
 
 If you're curious and want to know if your plugin uses CocoaPods, follow the steps described below:
 
@@ -48,13 +55,13 @@ If you're curious and want to know if your plugin uses CocoaPods, follow the ste
 
 1. Click the plugin module and open the extensibility configurations.
 
-    ![Screenshot of the OutSystems plugin module interface highlighting the extensibility configurations option.](images/cocoa_1.png "OutSystems Plugin Module Interface")
+    ![Screenshot of the OutSystems plugin module interface highlighting the extensibility configurations option.](images/cocoa-1-ss.png "OutSystems Plugin Module Interface")
 
-    ![Close-up of the OutSystems interface showing an arrow pointing to the extensibility configurations option.](images/cocoa_2.png "OutSystems Extensibility Configurations Arrow")
+    ![Close-up of the OutSystems interface showing an arrow pointing to the extensibility configurations option.](images/cocoa-2-ss.png "OutSystems Extensibility Configurations Arrow")
 
 1. Here you will find a JSON with the URL or the identifier for your plugin location.
 
-    ![Popup window displaying a JSON configuration for a plugin with a URL link in OutSystems.](images/plugin-extensibility-configurations-popup.png "Plugin Extensibility Configurations JSON Popup")
+    ![Popup window displaying a JSON configuration for a plugin with a URL link in OutSystems.](images/plugin-extensibility-configurations-popup-ss.png "Plugin Extensibility Configurations JSON Popup")
 
 1. Open this URL in the browser and search for a plugin.xml file (check [this example](https://github.com/phonegap/phonegap-plugin-push/blob/master/plugin.xml "https://github.com/phonegap/phonegap-plugin-push/blob/master/plugin.xml")).
 
@@ -65,4 +72,7 @@ If you're curious and want to know if your plugin uses CocoaPods, follow the ste
 <div class="info" markdown="1">
 
 To generate the app successfully, make sure that the podspec framework version is correct in the plugin.xml.
+
+For MABS 13, also check that the plugin.xml declares a `cordova-ios` engine of version 8 or higher. MABS 13 doesn't add plugins that declare a lower version to the iOS app, and the build doesn't show an error. For more information, refer to the [breaking changes](https://success.outsystems.com/support/release_notes/mobile_apps_build_service_versions/mabs_13_release_notes/#breaking-changes) in the MABS 13 release notes.
+
 </div>

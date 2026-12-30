@@ -2,6 +2,7 @@
 summary: Explore the migration process from unsupported to supported Firebase-based mobile plugins in OutSystems 11 (O11) for enhanced app performance and support.
 tags:
   - Forge
+  - Logging
   - Mobile app
   - Monitoring
   - Performance
@@ -24,6 +25,7 @@ topic:
   - migrate-analytics-logevent
   - migrate-cloud-messaging-notifications
   - migrate-firebase-plugin
+isautopublish: true
 ---
 
 # Migrating to the supported Firebase-based mobile plugins
@@ -45,6 +47,8 @@ Firebase-based plugins offer an integration with Firebase. Firebase is a Google 
 | [Performance Monitoring](https://www.outsystems.com/forge/Component_Overview.aspx?ProjectId=10706) | Gain insight into the performance of your mobile apps. |
 | [Crash Reporting](https://www.outsystems.com/forge/Component_Overview.aspx?ProjectId=10705) | Get real-time crash reporting to help you track, prioritize, and fix stability issues. |
 | [Cloud Messaging](https://www.outsystems.com/forge/Component_Overview.aspx?ProjectId=12174) | Send, receive and manage notifications. |
+
+MABS 13 requires minimum versions of the Analytics, Cloud Messaging, Crash Reporting, and Performance Monitoring plugins. For the minimum versions, refer to the [system requirements](https://success.outsystems.com/support/release_notes/mobile_apps_build_service_versions/mabs_13_release_notes/#system-requirements) in the MABS 13 release notes.
 
 This document refers to the OutSystems plugins as **supported plugins**. Forge also contains **unsupported plugins**, which are mostly the plugins contributed by partners and community.
 
@@ -97,7 +101,7 @@ See [Reference of the plugin actions](#reference-of-the-plugin-actions) for more
   
     ![Screenshot of Service Studio where additional parameters are being set for the new LogEvent2 action.](images/migrate-to-firebase-additional-values-ss.png "Adding Additional Parameters in Service Studio")
 
-## Example of sending and receiving a notification with the Cloud Messaging Plugin
+## Example of sending and receiving a notification with the Cloud Messaging plugin
 
 If you want to subscribe to a topic and receive notifications for it, follow these steps:
 
@@ -146,11 +150,11 @@ Check out the [sample app](#sample-app) to see how to:
 * Set the current screen name
 * Set the parameters that the apps sends with every event logged from the device, including automatic events
 
-### Cloud Messaging
+### Cloud Messaging plugin
 
 The list of relevant actions in the two plugins.
 
-| Firebase Mobile (unsupported) && Firebase CM Compat R&D (unsupported) | Cloud Messaging Plugin (supported) |
+| Firebase Mobile (unsupported) && Firebase CM Compat R&D (unsupported) | Cloud Messaging plugin (supported) |
 | -------------------------------------------------------------------- | ---------------------------------- |
 | ClearAllNotifications | ClearNotifications |
 | GetBadgeNumber | GetBadgeNumber |
@@ -201,7 +205,7 @@ Check out the [sample app](#sample-app) to see how to:
 * Get pending silent notifications
 * Clear all notifications from the notification central of a device
 
-### Crash Reporting
+### Crash reporting
 
 The list of relevant actions in the two plugins.
 
