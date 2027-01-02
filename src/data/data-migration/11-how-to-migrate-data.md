@@ -5,6 +5,7 @@ tags:
   - Data
   - Data Model
   - Entities
+  - Events
   - SQL
   - Triggers
 locale: en-us
